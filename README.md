@@ -1,6 +1,6 @@
-# AoC cdnfix: make Daily Login Rewards claimable again
+# AoC cdnfix: make Daily Login Rewards claimable again(FUNCOM FIXED IT ON THEIR END)
 
-**Funcom have fixed Daily Rewards on their server side.**
+**Funcom have fixed Daily Rewards on their server side. But still there is a bug where Item Shop item description does not work, this fix fixes that. But it's nothing usefull.**
 Background and the full investigation: [Funcom forum thread](https://forums.funcom.com/t/daily-login-rewards-cant-be-claimed-rewards-page-scripts-fail-in-the-in-game-browser-cause-found/304007).
 
 ## The problem
