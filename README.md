@@ -1,7 +1,6 @@
 # AoC cdnfix: make Daily Login Rewards claimable again
 
-**The cause was found, and the first fix made, by Nitrogen** (Age of Conan player). Shared here with their
-permission by Achreen / moonbah.
+**Funcom have fixed Daily Rewards on their server side.**
 Background and the full investigation: [Funcom forum thread](https://forums.funcom.com/t/daily-login-rewards-cant-be-claimed-rewards-page-scripts-fail-in-the-in-game-browser-cause-found/304007).
 
 ## The problem
